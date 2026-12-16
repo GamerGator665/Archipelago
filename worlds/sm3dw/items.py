@@ -99,12 +99,18 @@ filler = {
     "Random Powerup": ItemData(48, IC.filler, ItemGroup.FILLER),
     "Fill up Extra Power-Up Slot": ItemData(49, IC.filler, ItemGroup.FILLER),
 
-    # EVERYTHING FURTHER IS USELESS FILLER, JUNK, IF YOU WILL
-    "Yellow Star": ItemData(52, IC.filler, ItemGroup.FILLER),
-    "Red Star": ItemData(53, IC.filler, ItemGroup.FILLER),   
-    "Orange Star": ItemData(54, IC.filler, ItemGroup.FILLER),
-    "Grey Star": ItemData(55, IC.filler, ItemGroup.FILLER),
-    "Stamp": ItemData(55, IC.filler, ItemGroup.FILLER),
+    # Added filler. Again, all of these are suggestions. The first four really do make me think of Celeste not gonna lie but whatever
+    "Yellow Star": ItemData(52, IC.filler, ItemGroup.FILLER), # Junk (no gameplay effect)
+    "Red Star": ItemData(53, IC.filler, ItemGroup.FILLER), # Junk (no gameplay effect)
+    "Blue Star": ItemData(54, IC.filler, ItemGroup.FILLER), # Junk (no gameplay effect)
+    "Aqua Star": ItemData(53, IC.filler, ItemGroup.FILLER), # Junk (no gameplay effect)
+    "Instant Fire Flower": ItemData(54, IC.filler, ItemGroup.FILLER), # This would only effect gameplay if the power-up was unlocked
+    "Instant Super Leaf": ItemData(55, IC.filler, ItemGroup.FILLER), # This would only effect gameplay if the power-up was unlocked
+    "Instant Super Mushroom": ItemData(56, IC.filler, ItemGroup.FILLER), # This would only effect gameplay if the power-up was unlocked
+    "Instant Cat Bell": ItemData(57, IC.filler, ItemGroup.FILLER), # This would only effect gameplay if the power-up was unlocked
+    "Instant Lucky Bell": ItemData(58, IC.filler, ItemGroup.FILLER), # This would only effect gameplay if the power-up was unlocked
+    "Instant Boomerang Flower": ItemData(59, IC.filler, ItemGroup.FILLER), # This would only effect gameplay if the power-up was unlocked
+    "Stamp": ItemData(60, IC.filler, ItemGroup.FILLER), # Increases count of stamps, but useless
 }
 
 traps = {
