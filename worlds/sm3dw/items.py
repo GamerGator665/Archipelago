@@ -78,19 +78,19 @@ unlocks = {
 }
 
 stars = {
-    "World 1 Star": ItemData(33, IC.progression, ItemGroup.STARS),
-    "World 2 Star": ItemData(34, IC.progression, ItemGroup.STARS),
-    "World 3 Star": ItemData(35, IC.progression, ItemGroup.STARS),
-    "World 4 Star": ItemData(36, IC.progression, ItemGroup.STARS),
-    "World 5 Star": ItemData(37, IC.progression, ItemGroup.STARS),
-    "World 6 Star": ItemData(38, IC.progression, ItemGroup.STARS),
-    "World Castle Star": ItemData(39, IC.progression, ItemGroup.STARS),
-    "World Bowser Star": ItemData(40, IC.progression, ItemGroup.STARS),
-    "World Star Star": ItemData(41, IC.progression, ItemGroup.STARS),
-    "World Flower Star": ItemData(42, IC.progression, ItemGroup.STARS),
-    "World Mushroom Star": ItemData(43, IC.progression, ItemGroup.STARS),
-    "World Crown Star": ItemData(44, IC.progression, ItemGroup.STARS),
-    "Star": ItemData(45, IC.progression, ItemGroup.STARS),
+    "World 1 Green Star": ItemData(33, IC.progression, ItemGroup.STARS),
+    "World 2 Green Star": ItemData(34, IC.progression, ItemGroup.STARS),
+    "World 3 Green Star": ItemData(35, IC.progression, ItemGroup.STARS),
+    "World 4 Green Star": ItemData(36, IC.progression, ItemGroup.STARS),
+    "World 5 Green Star": ItemData(37, IC.progression, ItemGroup.STARS),
+    "World 6 Green Star": ItemData(38, IC.progression, ItemGroup.STARS),
+    "World Castle Green Star": ItemData(39, IC.progression, ItemGroup.STARS),
+    "World Bowser Green Star": ItemData(40, IC.progression, ItemGroup.STARS),
+    "World Star Green Star": ItemData(41, IC.progression, ItemGroup.STARS),
+    "World Flower Green Star": ItemData(42, IC.progression, ItemGroup.STARS),
+    "World Mushroom Green Star": ItemData(43, IC.progression, ItemGroup.STARS),
+    "World Crown Green Star": ItemData(44, IC.progression, ItemGroup.STARS),
+    "Green Star": ItemData(45, IC.progression, ItemGroup.STARS),
 }
 
 filler = {
