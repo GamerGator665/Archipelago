@@ -98,6 +98,13 @@ filler = {
     "15-UP": ItemData(47, IC.filler, ItemGroup.FILLER),
     "Random Powerup": ItemData(48, IC.filler, ItemGroup.FILLER),
     "Fill up Extra Power-Up Slot": ItemData(49, IC.filler, ItemGroup.FILLER),
+
+    # EVERYTHING FURTHER IS USELESS FILLER, JUNK, IF YOU WILL
+    "Yellow Star": ItemData(52, IC.filler, ItemGroup.FILLER),
+    "Red Star": ItemData(53, IC.filler, ItemGroup.FILLER),   
+    "Orange Star": ItemData(54, IC.filler, ItemGroup.FILLER),
+    "Grey Star": ItemData(55, IC.filler, ItemGroup.FILLER),
+    "Stamp": ItemData(55, IC.filler, ItemGroup.FILLER),
 }
 
 traps = {
